@@ -16,3 +16,7 @@ For example, you only need a HTML5 compliant browser to connect to a virtual des
 - AVD uses a reverse connect protocol which is more secure than RDP
 
 Risk: session hosts open inbound ports to VMs
+
+# License requirement
+- a Windows or Microsoft 365 license
+- a Microsoft Remote Desktop Services (RDS) Client Access License (CAL)
